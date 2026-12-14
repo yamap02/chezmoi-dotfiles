@@ -293,7 +293,8 @@
     "enabled": true,
     "filesystem": {
       "allowWrite": [
-        "~/.Trash"
+        "~/.Trash",
+        "~/aice/work"
       ]
     },
     "excludedCommands": [
