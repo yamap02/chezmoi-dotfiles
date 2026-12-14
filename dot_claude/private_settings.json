@@ -294,6 +294,7 @@
     "filesystem": {
       "allowWrite": [
         "~/.Trash",
+        "~/Downloads",
         "~/aice/work"
       ]
     },
