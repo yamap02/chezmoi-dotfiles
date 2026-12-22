@@ -318,7 +318,7 @@
   "outputStyle": "Proactive",
   "language": "japanese",
   "sandbox": {
-    "enabled": true,
+    "enabled": false,
     "network": {
       "allowedDomains": [
         "registry.npmjs.org",
