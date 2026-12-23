@@ -68,18 +68,10 @@
       "Read(./**/.env.test)"
     ],
     "ask": [
-      "Bash(git push *)",
-      "Bash(git reset --hard *)",
-      "Bash(git clean *)",
-      "Bash(rm -rf *)",
-      "Bash(npm publish *)",
-      "Bash(pnpm publish *)",
-      "Bash(find * -delete*)",
-      "Bash(find * -exec *)"
     ],
     "defaultMode": "bypassPermissions"
   },
-  "model": "claude-sonnet-5-5",
+  "model": "claude-sonnet-5-6",
   "hooks": {
     "SessionStart": [
       {
@@ -284,8 +276,6 @@
     ]
   },
   "enabledPlugins": {
-    "frontend-design@claude-plugins-official": true,
-    "i-have-adhd@i-have-adhd": true,
     "pstack@cursor-plugins": true,
     "strategy-consultant@strategy-consultant-local": true
   },
@@ -294,12 +284,6 @@
       "source": {
         "source": "git",
         "url": "git@github.com:AICE-inc/aice-claude-plugins.git"
-      }
-    },
-    "i-have-adhd": {
-      "source": {
-        "source": "github",
-        "repo": "ayghri/i-have-adhd"
       }
     },
     "cursor-plugins": {
@@ -336,7 +320,6 @@
       "git worktree *"
     ]
   },
-  "advisorModel": "claude-opus-5-5",
   "autoUpdatesChannel": "stable",
   "agentPushNotifEnabled": true
 }
